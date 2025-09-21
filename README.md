@@ -14,7 +14,8 @@ Eu selecionei e implementei a solução para três problemas, sendo os três de 
 
 | Matrícula  | Aluno                               |
 | :--------- | :---------------------------------- |
-| 231028989 | Joao Pedro Ferreira Moraes          |
+| 231028989  | Joao Pedro Ferreira Moraes          |
+| 231026680  | Cibelly Lourenço Ferreira           |
 
 
 ## 🛠️ Tecnologias Utilizadas
